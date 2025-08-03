@@ -1,0 +1,16 @@
+// script.js
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const status = document.getElementById('status');
+  status.textContent = 'Enviando...';
+
+  // Simula un envío al servidor
+  setTimeout(() => {
+    status.textContent = '¡Mensaje enviado con éxito!';
+    status.style.color = 'green';
+    this.reset();
+  }, 1000);
+});
+
+
+ 
